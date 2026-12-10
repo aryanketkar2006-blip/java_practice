@@ -5,11 +5,11 @@ class Computer1 {
     }
 
     public String Getmeapen(int cost) {
-        int pens = cost / 10;
-        int remainingAmount = cost % 10;
+        int pens = cost / 12;
+        int remainingAmount = cost % 12;
 
-        int pencils = remainingAmount / 5;
-        int change = remainingAmount % 5;
+        int pencils = remainingAmount / 7;
+        int change = remainingAmount % 7;
 
         String result = "";
 
