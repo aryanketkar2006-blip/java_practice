@@ -39,12 +39,19 @@ public class jaggedarray {
         nums[2][2] = 6978;
         nums[2][3] = 78;
 
-        for (int i=0;i< nums.length;i++){
-            for (int j=0;j<nums[i].length;j++){
+        for (int i = 0; i < nums.length; i++) {
+            for (int j = 0; j < nums[i].length; j++) {
                 System.out.print(nums[i][j] + " ");
             }
-            System.out.println( );
         }
+            System.out.println();
+
+        for (int n[]:nums){
+            for (int m:n){
+                System.out.println(m + " ");
+            }
+        }
+
     }
 }
 
