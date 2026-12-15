@@ -3,8 +3,6 @@ class Student{
     String name;
     int enrollmentNo;
 }
-
-
 public class arraysofobject {
     public static void main(String[]args){
 
@@ -29,6 +27,11 @@ public class arraysofobject {
 //or
         for(int i=0;i< student.length;i++){
             System.out.println(student[i].name + ":" + student[i].rollNo);
+        }
+
+//You can even use enhanced for loop
+        for(Student stud : student){
+            System.out.println(stud.name + ":" + stud.rollNo);
         }
     }
 }
