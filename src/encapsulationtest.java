@@ -1,0 +1,31 @@
+import javax.naming.Name;
+
+class Human{
+    private int age;
+    private String name;
+
+    public int getAge(){
+        return age;
+    }
+
+    public void setAge(int a){
+        age = a;
+    }
+
+    public String getName(){
+        return name;
+    }
+
+    public void setName(String n){
+        name = n;
+    }
+}
+public class encapsulationtest {
+    public static void main(String[] args){
+        Human obj = new Human();
+        obj.setAge(20);
+        obj.setName("Aryan");
+
+        System.out.println(obj.getName() + " : " + obj.getAge());
+    }
+}
